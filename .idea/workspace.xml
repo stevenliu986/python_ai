@@ -1,0 +1,668 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f9035937-4b17-4b6c-aa6c-c55a91336f77" name="Changes" comment="列表练习题高级">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/MypyPlugin.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/python_ai.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/基本概念/5.类/01_类的定义.py" beforeDir="false" afterPath="$PROJECT_DIR$/基本概念/5.类/01_类的定义.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;stevenliu986&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/stevenliu986/python_ai.git&quot;,
+    &quot;accountId&quot;: &quot;d7f87d13-b467-42bb-be7a-e7bf08ea3752&quot;
+  }
+}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FzIyHv5CQPh05ZoP3g6yBi5Y7N" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.01.入门程序.executor": "Run",
+    "Python.01_一些概念.executor": "Run",
+    "Python.01_列表_定义列表.executor": "Run",
+    "Python.01_类的定义.executor": "Run",
+    "Python.02.getter和setter.executor": "Run",
+    "Python.02_主进程_子进程.executor": "Run",
+    "Python.03_列表_增删改查.executor": "Run",
+    "Python.04.多返回值与参数打包和解包.executor": "Run",
+    "Python.05.条件表达式.executor": "Run",
+    "Python.06.数据处理_map函数.executor": "Run",
+    "Python.06.数据处理常用函数.executor": "Run",
+    "Python.07.列表推导式.executor": "Run",
+    "Python.07_1_列表练习.executor": "Run",
+    "Python.08.闭包.executor": "Run",
+    "Python.09.装饰器.executor": "Run",
+    "Python.10.异常处理.executor": "Run",
+    "Python.11.自定义异常.executor": "Run",
+    "Python.12.手写迭代器.executor": "Run",
+    "Python.12_序列的切片操作.executor": "Run",
+    "Python.13.生成器.executor": "Run",
+    "Python.14.读取文件.executor": "Run",
+    "Python.15.关于with.executor": "Run",
+    "Python.15_算数运算符.executor": "Run",
+    "Python.16.写入文件.executor": "Run",
+    "Python.16_赋值运算符.executor": "Run",
+    "Python.17.目录操作.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SONARLINT_PRECOMMIT_ANALYSIS": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/luojunliu/Soft/FullStack/python_ai",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "editor.preferences.tabs",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql_aurora"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/基本概念/1.数据类型" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/基本概念/2.循环" />
+      <recent name="$PROJECT_DIR$/基本概念/1.数据类型" />
+      <recent name="$PROJECT_DIR$/基本概念" />
+      <recent name="$PROJECT_DIR$/第一章" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="01_类的定义" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python_ai" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/基本概念/5.类" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/基本概念/5.类/01_类的定义.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="01_列表_定义列表" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python_ai" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/基本概念/4.复合数据类型" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/基本概念/4.复合数据类型/01_列表_定义列表.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="03_列表_增删改查" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python_ai" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/基本概念/4.复合数据类型" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/基本概念/4.复合数据类型/03_列表_增删改查.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="07_1_列表练习" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python_ai" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/基本概念/4.复合数据类型" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/基本概念/4.复合数据类型/07_1_列表练习.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="12_序列的切片操作" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python_ai" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/基本概念/4.复合数据类型" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/基本概念/4.复合数据类型/12_序列的切片操作.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f9035937-4b17-4b6c-aa6c-c55a91336f77" name="Changes" comment="" />
+      <created>1783071723396</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783071723396</updated>
+      <workItem from="1783071724403" duration="1334000" />
+      <workItem from="1783073347987" duration="1390000" />
+      <workItem from="1783133483655" duration="1703000" />
+      <workItem from="1783135807160" duration="3222000" />
+      <workItem from="1783147720516" duration="6989000" />
+      <workItem from="1783226500169" duration="1880000" />
+      <workItem from="1783229665102" duration="3000" />
+      <workItem from="1783242556815" duration="23710000" />
+      <workItem from="1783333714062" duration="784000" />
+      <workItem from="1783377201278" duration="1528000" />
+      <workItem from="1783379793135" duration="17289000" />
+      <workItem from="1783468866434" duration="1918000" />
+      <workItem from="1783641307895" duration="7073000" />
+      <workItem from="1783652642178" duration="754000" />
+      <workItem from="1783655414698" duration="4123000" />
+      <workItem from="1783733786106" duration="1736000" />
+      <workItem from="1784683916462" duration="887000" />
+      <workItem from="1784701513813" duration="65000" />
+      <workItem from="1784701588344" duration="330000" />
+      <workItem from="1784717359857" duration="6671000" />
+      <workItem from="1784933975482" duration="2000" />
+      <workItem from="1784936204485" duration="27000" />
+      <workItem from="1784936243205" duration="3986000" />
+      <workItem from="1784941627702" duration="177000" />
+      <workItem from="1784942504964" duration="8961000" />
+      <workItem from="1785027731799" duration="2451000" />
+      <workItem from="1785045189757" duration="22000" />
+      <workItem from="1785229888276" duration="2057000" />
+      <workItem from="1785736520916" duration="8489000" />
+      <workItem from="1785826480331" duration="610000" />
+      <workItem from="1785924855886" duration="3152000" />
+      <workItem from="1786153586316" duration="3081000" />
+      <workItem from="1786246335992" duration="535000" />
+      <workItem from="1786621516849" duration="221000" />
+      <workItem from="1786622404108" duration="661000" />
+      <workItem from="1786755681780" duration="2739000" />
+      <workItem from="1786759351168" duration="24000" />
+      <workItem from="1786759384174" duration="17816000" />
+      <workItem from="1786861636004" duration="6307000" />
+      <workItem from="1787136075031" duration="123000" />
+      <workItem from="1787136563777" duration="3412000" />
+      <workItem from="1787351999735" duration="14701000" />
+      <workItem from="1787462738246" duration="11676000" />
+      <workItem from="1787621361388" duration="2543000" />
+      <workItem from="1787736512825" duration="1685000" />
+      <workItem from="1787820652904" duration="2623000" />
+      <workItem from="1787908360670" duration="108000" />
+      <workItem from="1787961140043" duration="610000" />
+      <workItem from="1788169886316" duration="2712000" />
+      <workItem from="1788257168283" duration="838000" />
+      <workItem from="1793417427813" duration="398000" />
+      <workItem from="1793436588731" duration="1416000" />
+      <workItem from="1793960675817" duration="377000" />
+      <workItem from="1793961103057" duration="534000" />
+      <workItem from="1793961727509" duration="12000" />
+      <workItem from="1793961798745" duration="366000" />
+    </task>
+    <task id="LOCAL-00001" summary="创建gitignore文件">
+      <option name="closed" value="true" />
+      <created>1783071886470</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1783071886470</updated>
+    </task>
+    <task id="LOCAL-00002" summary="python入门程序">
+      <option name="closed" value="true" />
+      <created>1783138770058</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1783138770058</updated>
+    </task>
+    <task id="LOCAL-00003" summary="python的getter和setter">
+      <option name="closed" value="true" />
+      <created>1783138786767</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1783138786767</updated>
+    </task>
+    <task id="LOCAL-00004" summary="python的抽象类">
+      <option name="closed" value="true" />
+      <created>1783138800338</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1783138800338</updated>
+    </task>
+    <task id="LOCAL-00005" summary="python的多返回值">
+      <option name="closed" value="true" />
+      <created>1783138828814</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1783138828814</updated>
+    </task>
+    <task id="LOCAL-00006" summary="python的条件表达式">
+      <option name="closed" value="true" />
+      <created>1783139596597</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1783139596597</updated>
+    </task>
+    <task id="LOCAL-00007" summary="数据处理的常用函数">
+      <option name="closed" value="true" />
+      <created>1783156990980</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1783156990980</updated>
+    </task>
+    <task id="LOCAL-00008" summary="列表推导式">
+      <option name="closed" value="true" />
+      <created>1783160013898</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1783160013898</updated>
+    </task>
+    <task id="LOCAL-00009" summary="闭包">
+      <option name="closed" value="true" />
+      <created>1783229586426</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1783229586426</updated>
+    </task>
+    <task id="LOCAL-00010" summary="闭包">
+      <option name="closed" value="true" />
+      <created>1783229616255</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1783229616255</updated>
+    </task>
+    <task id="LOCAL-00011" summary="装饰器">
+      <option name="closed" value="true" />
+      <created>1783249809506</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1783249809506</updated>
+    </task>
+    <task id="LOCAL-00012" summary="装饰器">
+      <option name="closed" value="true" />
+      <created>1783289565119</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1783289565119</updated>
+    </task>
+    <task id="LOCAL-00013" summary="修改文件夹">
+      <option name="closed" value="true" />
+      <created>1783293365096</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1783293365096</updated>
+    </task>
+    <task id="LOCAL-00014" summary="异常处理与自定义异常">
+      <option name="closed" value="true" />
+      <created>1783297562495</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1783297562495</updated>
+    </task>
+    <task id="LOCAL-00015" summary="异常处理与自定义异常">
+      <option name="closed" value="true" />
+      <created>1783314845424</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1783314845424</updated>
+    </task>
+    <task id="LOCAL-00016" summary="迭代器">
+      <option name="closed" value="true" />
+      <created>1783314859216</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1783314859216</updated>
+    </task>
+    <task id="LOCAL-00017" summary="生成器">
+      <option name="closed" value="true" />
+      <created>1783325434473</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1783325434473</updated>
+    </task>
+    <task id="LOCAL-00018" summary="添加注释">
+      <option name="closed" value="true" />
+      <created>1784719033598</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1784719033598</updated>
+    </task>
+    <task id="LOCAL-00019" summary="添加方法三">
+      <option name="closed" value="true" />
+      <created>1784798178105</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1784798178105</updated>
+    </task>
+    <task id="LOCAL-00020" summary="使用t生成器改写">
+      <option name="closed" value="true" />
+      <created>1784940853856</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1784940853856</updated>
+    </task>
+    <task id="LOCAL-00021" summary="添加注释">
+      <option name="closed" value="true" />
+      <created>1784944910552</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1784944910552</updated>
+    </task>
+    <task id="LOCAL-00022" summary="使用生成器编写函数生成斐波那契数">
+      <option name="closed" value="true" />
+      <created>1784945420185</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1784945420185</updated>
+    </task>
+    <task id="LOCAL-00023" summary="直接获取数据">
+      <option name="closed" value="true" />
+      <created>1784945806008</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1784945806008</updated>
+    </task>
+    <task id="LOCAL-00024" summary="生成器表达式">
+      <option name="closed" value="true" />
+      <created>1784946596476</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1784946596476</updated>
+    </task>
+    <task id="LOCAL-00025" summary="文件操作之读取文件">
+      <option name="closed" value="true" />
+      <created>1785029018020</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1785029018020</updated>
+    </task>
+    <task id="LOCAL-00026" summary="with概念扩展">
+      <option name="closed" value="true" />
+      <created>1785029768441</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1785029768441</updated>
+    </task>
+    <task id="LOCAL-00027" summary="写入文件">
+      <option name="closed" value="true" />
+      <created>1785750981304</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1785750981304</updated>
+    </task>
+    <task id="LOCAL-00028" summary="目录操作">
+      <option name="closed" value="true" />
+      <created>1785750994188</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1785750994188</updated>
+    </task>
+    <task id="LOCAL-00029" summary="添加基本概念">
+      <option name="closed" value="true" />
+      <created>1785925820706</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1785925820706</updated>
+    </task>
+    <task id="LOCAL-00030" summary="添加练习">
+      <option name="closed" value="true" />
+      <created>1785926746845</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1785926746845</updated>
+    </task>
+    <task id="LOCAL-00031" summary="进程和线程">
+      <option name="closed" value="true" />
+      <created>1785926931274</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1785926931274</updated>
+    </task>
+    <task id="LOCAL-00032" summary="添加注释">
+      <option name="closed" value="true" />
+      <created>1786768229166</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1786768229166</updated>
+    </task>
+    <task id="LOCAL-00033" summary="列表练习题初级">
+      <option name="closed" value="true" />
+      <created>1786787105709</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1786787105709</updated>
+    </task>
+    <task id="LOCAL-00034" summary="列表练习题中级">
+      <option name="closed" value="true" />
+      <created>1787621728541</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1787621728541</updated>
+    </task>
+    <task id="LOCAL-00035" summary="列表练习题高级">
+      <option name="closed" value="true" />
+      <created>1788257991067</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1788257991067</updated>
+    </task>
+    <option name="localTasksCounter" value="36" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="dependencySupport" implementationName="executable:docker" />
+    <option featureType="com.intellij.configurationType" implementationName="PythonConfigurationType" />
+    <option featureType="dependencySupport" implementationName="executable:kubectl" />
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.py" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="python的条件表达式" />
+    <MESSAGE value="数据处理的常用函数" />
+    <MESSAGE value="列表推导式" />
+    <MESSAGE value="闭包" />
+    <MESSAGE value="装饰器" />
+    <MESSAGE value="修改文件夹" />
+    <MESSAGE value="异常处理与自定义异常" />
+    <MESSAGE value="迭代器" />
+    <MESSAGE value="生成器" />
+    <MESSAGE value="添加方法三" />
+    <MESSAGE value="使用t生成器改写" />
+    <MESSAGE value="使用生成器编写函数生成斐波那契数" />
+    <MESSAGE value="直接获取数据" />
+    <MESSAGE value="生成器表达式" />
+    <MESSAGE value="文件操作之读取文件" />
+    <MESSAGE value="with概念扩展" />
+    <MESSAGE value="写入文件" />
+    <MESSAGE value="目录操作" />
+    <MESSAGE value="添加基本概念" />
+    <MESSAGE value="添加练习" />
+    <MESSAGE value="进程和线程" />
+    <MESSAGE value="添加注释" />
+    <MESSAGE value="列表练习题初级" />
+    <MESSAGE value="列表练习题中级" />
+    <MESSAGE value="列表练习题高级" />
+    <option name="LAST_COMMIT_MESSAGE" value="列表练习题高级" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/python_ai$01_.coverage" NAME="01_类的定义 Coverage Results" MODIFIED="1793438276303" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/基本概念/5.类" />
+    <SUITE FILE_PATH="coverage/python_ai$09_.coverage" NAME="09.装饰器 Coverage Results" MODIFIED="1783246466510" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/第一章" />
+    <SUITE FILE_PATH="coverage/python_ai$08_.coverage" NAME="08.闭包 Coverage Results" MODIFIED="1783227080405" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/python_ai$03__.coverage" NAME="03_列表_增删改查 Coverage Results" MODIFIED="1786767957122" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/基本概念/4.复合数据类型" />
+    <SUITE FILE_PATH="coverage/python_ai$01__.coverage" NAME="01_列表_定义列表 Coverage Results" MODIFIED="1786764502132" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/基本概念/4.复合数据类型" />
+    <SUITE FILE_PATH="coverage/python_ai$07_1_.coverage" NAME="07_1_列表练习 Coverage Results" MODIFIED="1787741410816" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/基本概念/4.复合数据类型" />
+    <SUITE FILE_PATH="coverage/python_ai$11_.coverage" NAME="11.自定义异常 Coverage Results" MODIFIED="1783297384410" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/基本概念" />
+    <SUITE FILE_PATH="coverage/python_ai$07_.coverage" NAME="07.列表推导式 Coverage Results" MODIFIED="1783158674133" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/第一章" />
+    <SUITE FILE_PATH="coverage/python_ai$10_.coverage" NAME="10.异常处理 Coverage Results" MODIFIED="1783294345764" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/python_ai$06__map.coverage" NAME="06.数据处理常用函数 Coverage Results" MODIFIED="1783156954392" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/第一章" />
+    <SUITE FILE_PATH="coverage/python_ai$04_.coverage" NAME="04.多返回值与参数打包和解包 Coverage Results" MODIFIED="1783138692441" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/第一章" />
+    <SUITE FILE_PATH="coverage/python_ai$13_.coverage" NAME="13.生成器 Coverage Results" MODIFIED="1783733848714" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/基本概念" />
+    <SUITE FILE_PATH="coverage/python_ai$05_.coverage" NAME="05.条件表达式 Coverage Results" MODIFIED="1783139427942" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/第一章" />
+    <SUITE FILE_PATH="coverage/python_ai$02_gettersetter.coverage" NAME="02.getter和setter Coverage Results" MODIFIED="1783133912841" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/第一章" />
+    <SUITE FILE_PATH="coverage/python_ai$12_.coverage" NAME="12_序列的切片操作 Coverage Results" MODIFIED="1786794563752" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/基本概念/4.复合数据类型" />
+  </component>
+</project>

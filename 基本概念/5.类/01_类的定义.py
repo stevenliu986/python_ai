@@ -9,3 +9,44 @@ class Person:
         self.name = name
         self.age = age
         self.gender = gender
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+class Person1:
+    def __init__(self, name, age, gender):
+        self.name = name
+        self.age = age
+        self.gender = gender
+
+p11 = Person1('John', 18, 'male')
+p11.address = 'Sydney, NSW'
+print(p11.__dict__)
+p12 = Person1('Tom', 22, 'male')
+print(p12.__dict__)
