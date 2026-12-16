@@ -1,0 +1,8 @@
+{
+  // 运行按钮（Code Runner）改用项目 venv 的解释器，不再依赖 PATH 上的 python
+  "code-runner.executorMap": {
+    "python": "D:\\MyFullStack\\python_ai\\.venv\\Scripts\\python.exe -u"
+  },
+  // Python 扩展默认解释器指向 venv（补全、调试、终端自动激活都用它）
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+}
