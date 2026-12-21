@@ -10,28 +10,7 @@
 """
 
 # ============================================================
-# 📖 知识点速查（做题前先读一遍；这里只讲方法用法，不给题目答案）
-# ------------------------------------------------------------
-# 索引：s[i] 取第 i 个字符（从 0 开始）；s[-i] 从末尾倒数，s[-1] 是最后一个字符。
-#     索引越界（如 s[100]）会报 IndexError。
-# 切片：s[start:stop] 取 [start, stop) 区间——含 start、不含 stop；
-#     start 省略默认从头，stop 省略默认到尾；
-#     切片区间越界不报错，能取多少取多少（s[1:100] 合法）。
-# find(sub) / index(sub)
-#     返回 sub 第一次出现的索引；找不到时 find 返回 -1，index 报 ValueError。
-# replace(old, new) / count(sub)
-#     替换所有出现 / 统计出现次数；都返回新值，不修改原字符串。
-# strip() / lstrip(ch) / rstrip(ch)
-#     去掉首尾空白（或指定字符 ch）/ 只去左侧 / 只去右侧。
-# startswith(prefix) / endswith(suffix)
-#     判断是否以 prefix 开头 / suffix 结尾，返回 True/False。
-# divmod(a, b)
-#     返回元组 (a // b, a % b)，即商和余数。
-# bool() 真值规则：0、0.0、""、None、空容器都是 False；其余都是 True。
-#     注意："0" 和 " " 是非空字符串，所以是 True。
-# f-string 格式：f"{x:.2f}" 保留两位小数；f"{x}" 大括号里可以写任意表达式。
-#     要输出字面量大括号需写两个：f"{{name}}"  →  {name}
-# 链式比较：1 < x < 10 等价于 1 < x and x < 10。
+# 说明：每道题前面附有 📖 知识点速查，卡住时看该题正上方的解释即可。
 # ============================================================
 
 # 1. 多重赋值交换。给定 a = 3 和 b = 5，用一条赋值语句交换两个变量的值（不用临时变量），打印 a 和 b。
@@ -72,17 +51,32 @@ print(type(n))
 # 把 s 转成 int、pi 转成 float、temp 转成 int，打印结果，观察 int() 对小数的处理。
 
 
+# 📖 索引：s[i]
+#     取第 i 个字符（从 0 开始）；s[-i] 从末尾倒数，s[-1] 是最后一个字符。
+#     索引越界（如 s[100]）会报 IndexError。
+#
 # 8. 字符串索引。给定 s = "Hello"，分别打印第一个字符、最后一个字符和索引为 2 的字符。
 
 
+# 📖 切片：s[start:stop]
+#     取 [start, stop) 区间——含 start、不含 stop；
+#     start 省略默认从头，stop 省略默认到尾；
+#     切片区间越界不报错，能取多少取多少（s[1:100] 合法）。
+#
 # 9. 字符串切片。给定 s = "Hello, World"，用切片分别取出 "Hello"、"World"
 # 和从索引 2 到末尾的子串，打印结果。
 
 
+# 📖 f-string 格式：f"{x:.2f}" 保留两位小数；f"{x}" 大括号里可以写任意表达式。
+#     要输出字面量大括号需写两个：f"{{name}}"  →  {name}
+#
 # 10. f-string 基本插值。给定 name = "Alice"、age = 25、height = 1.678，
 # 用 f-string 输出「Alice 今年 25 岁，身高 1.68 米」（身高保留两位小数）。
 
 
+# 📖 bool() 真值规则：0、0.0、""、None、空容器都是 False；其余都是 True。
+#     注意："0" 和 " " 是非空字符串，所以是 True。
+#
 # 11. bool() 转换。先预测 bool(0)、bool(1)、bool("")、bool("0")、bool([]) 的结果，
 # 写代码运行验证，并在注释里记下预测与实际是否一致。
 
@@ -116,21 +110,32 @@ print(type(n))
 #     然后用一个含 len() 的索引表达式（不写死数字）打印最后一个字符。
 
 
+# 📖 find(sub) / index(sub)
+#     返回 sub 第一次出现的索引；找不到时 find 返回 -1，index 报 ValueError。
+#
 # 18. find 与 index。给定 s = "I love programming"，
 #     用 find("gram") 和 index("gram") 分别找位置并打印；
 #     再尝试 index("java")，观察找不到时 index 和 find 的行为差异。
 
 
+# 📖 strip() / lstrip(ch) / rstrip(ch)
+#     去掉首尾空白（或指定字符 ch）/ 只去左侧 / 只去右侧。
+#
 # 19. strip 应用。给定 s = "  hello world  "，
 #     用 strip() 去掉首尾空格后打印，并比较去除前后的 len() 差值；
 #     再试试 strip("h") 和 strip("  hello")，观察 strip 参数的含义。
 
 
+# 📖 replace(old, new) / count(sub)
+#     替换所有出现 / 统计出现次数；都返回新值，不修改原字符串。
+#
 # 20. replace 与 count。给定 s = "banana"，
 #     用 replace("a", "o") 得到 "bonono" 并打印；
 #     用 count("a") 统计 a 的个数；用 count("na") 统计 "na" 出现的次数。
 
 
+# 📖 链式比较：1 < x < 10 等价于 1 < x and x < 10。
+#
 # 21. 链式比较。给定 x = 15，用链式比较判断 x 是否在 10 到 20 之间；
 #     再判断 x 是否不等于 15；打印两个结果。
 
@@ -139,6 +144,9 @@ print(type(n))
 #     每步打印 n；先预测每步结果再验证。
 
 
+# 📖 divmod(a, b)
+#     返回元组 (a // b, a % b)，即商和余数。
+#
 # 23. divmod。给定 a = 17、b = 5，用 divmod() 一次性得到商和余数；
 #     再用 // 和 % 分别计算，验证两种方法结果一致。
 
@@ -160,6 +168,9 @@ print(type(n))
 #     int("12px")、float("1 2")、int("")、str(123) + "456"。
 
 
+# 📖 startswith(prefix) / endswith(suffix)
+#     判断是否以 prefix 开头 / suffix 结尾，返回 True/False。
+#
 # 28. in 与切片验证。给定 word = "python"，
 #     分别判断 "py" in word、"java" not in word、"on" in word；
 #     再用切片验证 word 确实以 "py" 开头（如 word[:2] == "py"）。
