@@ -121,20 +121,30 @@ print(word[:2] == "py")
 #
 # 10. divmod。给定 a = 17、b = 5，用 divmod() 一次性得到商和余数；
 #     再用 // 和 % 分别计算，验证两种方法结果一致。
-
+a = 17
+b = 5
+result01 = divmod(a, b)
+result02 = a // b
+result03 = a % b
+print("=" * 10)
+print(result02 == result01[0])
+print(result03 == result01[1])
 
 # 📖 f-string：f"{x}" 大括号里可以写任意表达式（包括函数调用）。
 #
 # 11. f-string 表达式。给定 price = 19.99、quantity = 4，
 #     在 f-string 的大括号内直接计算并输出总价（保留两位小数）：「总价：79.96」；
 #     再试试在大括号里放函数调用，如 len("abc")。
-
+price = 19.99
+quantity = 4
+print(f"总价：{price*quantity:.2f}")
 
 # 📖 f-string 转义：要输出字面量大括号需写两个：f"{{name}}"  →  {name}
 #
 # 12. f-string 转义。用 f-string 输出字面量 {name}（不被替换成大括号里的变量），
 #     再输出 他说：「你好」（字符串里带引号），思考该怎么处理。
-
+print(f"{{name}}")
+print(f"他说：'你好'")
 
 # ============================================================
 # 第四部分： 综合运用
@@ -144,18 +154,28 @@ print(word[:2] == "py")
 #     用 find("gram") 和 index("gram") 分别找位置并打印；
 #     再尝试 index("java")，观察找不到时 index 和 find 的行为差异。
 #     （📖 find 找不到返回 -1；index 找不到报 ValueError。）
-
+s13 = "I love programming"
+index01 = s13.find("gram")
+index02 = s13.index("gram")
+index03 = s13.find("java")
+index04 = s13.index("java")
 
 # 14. 句子处理流水线。给定 s14 = "  Python Is Fun  "，依次完成以下操作，
 #     每步打印结果：strip 去首尾空格 → lower 转小写 → replace 把 "fun" 换成 "great"
 #     → title 每词首字母大写。
 #     （strip / replace 用法见 wk1 第 21、24 题前的速查；title 是每个单词首字母大写。）
-
+s14 = "  Python Is Fun  "
+print(s14.strip())
+print(s14.lower())
+print(s14.replace("fun", "great"))
+print(s14.title())
 
 # 15. 找错题。下面的代码想输出「字符串的首字符是：P，尾字符是：n」，
 #     但有 2 处错误，找出来并修正：
 #     s15 = "Python"
 #     print("字符串的首字符是：s[0]，尾字符是：" + s15[len])
+s15 = "Python"
+print(f"字符串的首字符是：{s[0]}，尾字符是：{s15[len(s15) -1]}")
 
 
 # ============================================================
@@ -167,7 +187,14 @@ print(word[:2] == "py")
 #         总分：267.5  平均分：89.2
 #     挑战：想想为什么三科成绩不能直接用字符串相加。
 # ============================================================
-
+name = input("学生姓名")
+chinese_score = float(input("语文成绩"))
+math_score = float(input("数学成绩"))
+english_score = float(input("英语成绩"))
+total_score = chinese_score + math_score + english_score
+print(
+    f"学生：{name}\n语文：{chinese_score} 数学：{math_score} 英语：{english_score}\n总分：{total_score}  平均分：{total_score / 3:.1f}"
+)
 
 # ============================================================
 # 复习自测（能口头答出即可，对应 wk1 题目，不用写代码）：
